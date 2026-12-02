@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Fable 5.5 use cases: public demos whose authors say they used Claude Fable 5.5. Not an official release. The public catalog is still Fable 5.1. 244 entries, 14 interactive, 230 videos.">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Fable 5.5 use cases: public demos whose authors say they used Claude Fable 5.5. Not an official release. The public catalog is still Fable 5.1. 245 entries, 14 interactive, 231 videos.">
 </p>
 
 A curated list of **public use cases attributed to Claude Fable 5.5**, collected from GitHub, X, and Hacker News.
@@ -8,7 +8,7 @@ A curated list of **public use cases attributed to Claude Fable 5.5**, collected
 
 **Status.** As of 2026-10-05, Anthropic's public model catalog still lists Claude Fable 5.1. This list does not claim an official Fable 5.5 release, and it does not copy rumored specs, prices, or benchmarks. An entry is included only when a public source says Fable 5.5 was used and the link still resolves.
 
-244 entries (14 interactive / games, 230 videos). Last updated 2026-11-28.
+245 entries (14 interactive / games, 231 videos). Last updated 2026-12-02.
 
 <p align="center">
   <img src="./assets/readme/proof.svg" width="100%" alt="Three sourced cases: Waymo built with Fable 5.5 and Three.js, a Hugging Face incident film imagined by Fable 5.5, and a human-progress film from one Fable 5.5 prompt.">
@@ -31,7 +31,7 @@ A source index, not a model card. The cases below are community posts. Each one 
 A post that only predicts a release, leaks a system prompt, or repeats someone else's video stays out. Nothing on this page is an official score, price, or spec.
 
 <p align="center">
-  <img src="./assets/readme/section-cases.svg" width="100%" alt="The list of 244 sourced Fable 5.5 cases, with the original titles and links.">
+  <img src="./assets/readme/section-cases.svg" width="100%" alt="The list of 245 sourced Fable 5.5 cases, with the original titles and links.">
 </p>
 
 ## Interactive 3D and games
@@ -110,6 +110,7 @@ Video works whose authors attribute them to Claude Fable 5.5. Each item links th
 - [Superman in 3D across art styles](https://x.com/chetaslua/status/2111458379386523724) — @chetaslua — A continuous Superman animation that moves through different art styles in 3D, which the author labels as Fable 5.5 and says was coded in Python using Blender.
 - [Tesla Roadster reveal from one reference image](https://x.com/Mr_Salio/status/2111209558899413482) — @Mr_Salio — A Tesla Roadster reveal video that the author titles as Fable 5.5, saying they gave it one reference image and it took around 10 hours.
 - [Pelican riding a bike](https://x.com/dummerspast39/status/2111391206848503923) — @dummerspast39 — A pelican riding a bike that the author titles as Fable 5.5.
+- [SVG of a bike riding a pelican](https://x.com/dummerspast39/status/2111519245733654775) — @dummerspast39 — An 18-second SVG animation of a bike riding a pelican, which the author titles as Fable 5.5. The post quotes the author's earlier DeepSeek 4.1 Flash version of the same prompt.
 - [SVG of a controller riding a bicycle riding a pelican](https://x.com/dummerspast39/status/2111577334436319355) — @dummerspast39 — An SVG animation of a controller riding a bicycle riding a pelican riding a bicycle riding a pelican, which the author titles as Fable 5.5.
 - [Boat floating in a garden, one shot](https://x.com/pankajkumar_dev/status/2111518872272814233) — @pankajkumar_dev — A night scene of a boat floating in a garden, with water reflections, trees, mountains, birds, a bridge, and lights, which the author says Fable 5.5 made in one go from a short request.
 - [Spider-Man scene from scratch in code](https://x.com/Mr_Salio/status/2111590674961154433) — @Mr_Salio — A Spider-Man scene in the style of a game cinematic that the author says Fable 5.5 built from scratch using only code, over about 7 hours. The author says the output came through Opus 5.5 routing.
