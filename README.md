@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Fable 5.5 use cases: public demos whose authors say they used Claude Fable 5.5. Not an official release. The public catalog is still Fable 5.1. 248 entries, 14 interactive, 234 videos.">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Fable 5.5 use cases: public demos whose authors say they used Claude Fable 5.5. Not an official release. The public catalog is still Fable 5.1. 249 entries, 14 interactive, 235 videos.">
 </p>
 
 A curated list of **public use cases attributed to Claude Fable 5.5**, collected from GitHub, X, and Hacker News.
@@ -8,7 +8,7 @@ A curated list of **public use cases attributed to Claude Fable 5.5**, collected
 
 **Status.** As of 2026-10-05, Anthropic's public model catalog still lists Claude Fable 5.1. This list does not claim an official Fable 5.5 release, and it does not copy rumored specs, prices, or benchmarks. An entry is included only when a public source says Fable 5.5 was used and the link still resolves.
 
-248 entries (14 interactive / games, 234 videos). Last updated 2026-12-18.
+249 entries (14 interactive / games, 235 videos). Last updated 2026-12-19.
 
 <p align="center">
   <img src="./assets/readme/proof.svg" width="100%" alt="Three sourced cases: Waymo built with Fable 5.5 and Three.js, a Hugging Face incident film imagined by Fable 5.5, and a human-progress film from one Fable 5.5 prompt.">
@@ -31,7 +31,7 @@ A source index, not a model card. The cases below are community posts. Each one 
 A post that only predicts a release, leaks a system prompt, or repeats someone else's video stays out. Nothing on this page is an official score, price, or spec.
 
 <p align="center">
-  <img src="./assets/readme/section-cases.svg" width="100%" alt="The list of 248 sourced Fable 5.5 cases, with the original titles and links.">
+  <img src="./assets/readme/section-cases.svg" width="100%" alt="The list of 249 sourced Fable 5.5 cases, with the original titles and links.">
 </p>
 
 ## Interactive 3D and games
@@ -299,6 +299,7 @@ Video works whose authors attribute them to Claude Fable 5.5. Each item links th
 - [Opus 5.5 vs Fable 5.5 desert-farm rooster](https://x.com/Flinzu/status/2128582200060957037) — @Flinzu — A 20-second 1080×1440 stacked comparison the author presents as Opus 5.5 (top) versus Fable 5.5 (bottom) on the same one-prompt rooster-sprints-through-a-desert-farm scene. Both halves are labeled on the video. Native video on the post.
 - [Pelican evolution, from a single cell to the universe](https://x.com/aura_uniiiii/status/2133025485601026403) — @aura_uniiiii — A 30-second film that follows a pelican from a single cell to the universe, which the author labels as a Fable 5.5 gray test, with native video on the post.
 - [CALDEIRA, a GTA-style game clone](https://x.com/TheDigitalRep/status/2133602165885190614) — @TheDigitalRep — A 113-second 1920×1080 gameplay video of a GTA-style game clone titled CALDEIRA ("An island with the sea inside it."), with a title menu, on-foot and driving play, a minimap, and a wanted level, which the author says they asked "Fable routing to Fable 5.5" to create as a single HTML file in one shot, in around 30 minutes, with native video on the post.
+- [Hudson River ditching flight game](https://x.com/BADPANDER/status/2134156512260182098) — @BADPANDER — Three 1024×768 screenshots of a flight game over the Hudson River (ハドソン川), with a cockpit, a landing-conditions checklist, and air-traffic callouts about ditching on the water. The author says they made the game on a whim, tried leaving the 3D models to Astra 6.3 and found the result underwhelming, and writes that everything else is Claude Fable 5.5.
 
 
 Routing rumors, release predictions, and roundups that do not themselves present an artifact are left out. No benchmark pages. Nothing here is an official Fable 5.5 score, price, or spec.
